@@ -50,6 +50,19 @@ https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/
 
 ---
 
+### Show no Veneto Bar (Foto 001)
+
+**Tipo:** Imagem
+**Contexto:** Foto da banda na porta do show no Veneto Bar, em 08/12/2012 — único show da banda no local e único show ao vivo com Binho. Da esquerda para a direita: Binho, Juan Jardel, Wallisson Dourado, James Lima e Maykon Deykon. Autoria não confirmada; possivelmente Mônica, esposa de James Lima.
+**Ano:** 2012
+**Integrantes na foto:** Binho, Juan Jardel, Wallisson Dourado, James Lima, Maykon Deykon
+**Arquivo:** images/show-08-12-2012_001.jpg
+
+**Link:**
+https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/images/show-08-12-2012_001.jpg
+
+---
+
 ### Show no Balaiada Rock (19/04/2009)
 
 - **Foto 001:** James e Wallisson - [Link](https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/images/show-19-04-2009_001.jpg)

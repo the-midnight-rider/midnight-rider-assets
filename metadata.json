@@ -19,12 +19,38 @@
       "title": "Primeira foto oficial da banda",
       "year": 2004,
       "description": "Primeiro registro fotográfico oficial da formação original.",
-      "members": ["Maykon", "Wallisson", "James", "Miqueias", "Juan"],
+      "members": [
+        "Maykon",
+        "Wallisson",
+        "James",
+        "Miqueias",
+        "Juan"
+      ],
       "images": [
         {
           "file": "foto 1.jpg",
           "path": "images/foto 1.jpg",
           "context": "Primeiro registro fotográfico oficial da banda, tirado em 2004. (arquivo: foto 1.jpg)"
+        }
+      ]
+    },
+    {
+      "id": "show-veneto-bar-2012",
+      "title": "Show no Veneto Bar (08/12/2012)",
+      "year": 2012,
+      "description": "Único show da Midnight Rider no Veneto Bar e único show ao vivo com Binho.",
+      "members": [
+        "Wallisson Dourado",
+        "Maykon Deykon",
+        "Binho",
+        "James Lima",
+        "Juan Jardel"
+      ],
+      "images": [
+        {
+          "file": "show-08-12-2012_001.jpg",
+          "path": "images/show-08-12-2012_001.jpg",
+          "context": "Foto da banda na porta do show no Veneto Bar em 08/12/2012. Da esquerda para a direita: Binho, Juan Jardel, Wallisson Dourado, James Lima e Maykon Deykon. Autoria não confirmada; possivelmente Mônica, esposa de James Lima. (arquivo: show-08-12-2012_001.jpg)"
         }
       ]
     }
