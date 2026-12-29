@@ -52,6 +52,21 @@ https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/
 
 ---
 
+### Despedida antes de Portugal (23/09/2020)
+
+**Tipo:** Imagem
+**Contexto:** Última foto de Maykon Deykon com os integrantes da banda, incluindo James Lima, antes de viajar para Portugal. Casa de James Lima, São Luís. Da esquerda para a direita: Aurélio Travassos, Wallisson Dourado, Maykon Deykon, Wallison Martins e James Lima. Foto por Mônica.
+**Ano:** 2020
+**Data:** 23/09/2020
+**Integrantes na foto:** Aurélio Travassos, Wallisson Dourado, Maykon Deykon, Wallison Martins, James Lima
+**Fotógrafa:** Mônica
+**Arquivo:** images/despedida-portugal-23-09-2020.jpg
+
+**Link:**
+https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/images/despedida-portugal-23-09-2020.jpg
+
+---
+
 ### Foto Fim do Show em 18/10/2023
 
 **Tipo:** Imagem

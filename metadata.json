@@ -79,6 +79,27 @@
           "context": "Recriação da primeira foto oficial da banda (2004), durante um churrasco de reencontro na casa dos pais de Juan Jardel, em São Luís, em 02/02/2020. Da esquerda para a direita: Miqueias Ferreira, Wallisson Dourado, Juan Jardel, James Lima e Maykon Deykon. Foto por Aurélio Travassos. (arquivo: recriacao-foto-oficial-02-02-2020.jpg)"
         }
       ]
+    },
+    {
+      "id": "despedida-portugal-2020",
+      "title": "Despedida antes de Portugal (23/09/2020)",
+      "year": 2020,
+      "description": "Última foto de Maykon Deykon com os integrantes da banda, incluindo James Lima, antes de viajar para Portugal, na casa de James Lima, em São Luís.",
+      "members": [
+        "Aurélio Travassos",
+        "Wallisson Dourado",
+        "Maykon Deykon",
+        "Wallison Martins",
+        "James Lima"
+      ],
+      "photographer": "Mônica",
+      "images": [
+        {
+          "file": "despedida-portugal-23-09-2020.jpg",
+          "path": "images/despedida-portugal-23-09-2020.jpg",
+          "context": "Última foto de Maykon Deykon com os integrantes da banda, incluindo James Lima, antes de viajar para Portugal, na casa de James Lima, em São Luís, em 23/09/2020. Da esquerda para a direita: Aurélio Travassos, Wallisson Dourado, Maykon Deykon, Wallison Martins e James Lima. Foto por Mônica. (arquivo: despedida-portugal-23-09-2020.jpg)"
+        }
+      ]
     }
   ]
 }
