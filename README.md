@@ -61,6 +61,19 @@ https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/
 **Link:**
 https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/images/show-08-12-2012_001.jpg
 
+### Show no Veneto Bar (Foto 002)
+
+**Tipo:** Imagem
+**Contexto:** Foto noturna do show no Veneto Bar, em 08/12/2012. Da esquerda para a direita: James Lima e Maykon Deykon. Autoria desconhecida; publicação autorizada.
+**Ano:** 2012
+**Integrantes na foto:** James Lima e Maykon Deykon
+**Arquivo:** images/show-08-12-2012_002.jpg
+
+**Link:**
+https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/images/show-08-12-2012_002.jpg
+
+---
+
 ---
 
 ### Show no Balaiada Rock (19/04/2009)
