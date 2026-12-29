@@ -58,6 +58,27 @@
           "context": "Foto noturna do show no Veneto Bar em 08/12/2012. Da esquerda para a direita: James Lima e Maykon Deykon. Autoria desconhecida; publicação autorizada. (arquivo: show-08-12-2012_002.jpg)"
         }
       ]
+    },
+    {
+      "id": "recriacao-foto-oficial-2020",
+      "title": "Recriação da Primeira Foto Oficial (02/02/2020)",
+      "year": 2020,
+      "description": "Recriação da primeira foto oficial da banda (2004), durante um churrasco de reencontro na casa dos pais de Juan Jardel, em São Luís.",
+      "members": [
+        "Miqueias Ferreira",
+        "Wallisson Dourado",
+        "Juan Jardel",
+        "James Lima",
+        "Maykon Deykon"
+      ],
+      "photographer": "Aurélio Travassos",
+      "images": [
+        {
+          "file": "recriacao-foto-oficial-02-02-2020.jpg",
+          "path": "images/recriacao-foto-oficial-02-02-2020.jpg",
+          "context": "Recriação da primeira foto oficial da banda (2004), durante um churrasco de reencontro na casa dos pais de Juan Jardel, em São Luís, em 02/02/2020. Da esquerda para a direita: Miqueias Ferreira, Wallisson Dourado, Juan Jardel, James Lima e Maykon Deykon. Foto por Aurélio Travassos. (arquivo: recriacao-foto-oficial-02-02-2020.jpg)"
+        }
+      ]
     }
   ]
 }

@@ -37,6 +37,21 @@ https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/
 
 ---
 
+### Recriação da Primeira Foto Oficial (02/02/2020)
+
+**Tipo:** Imagem
+**Contexto:** Recriação da primeira foto oficial da banda (2004), durante um churrasco de reencontro na casa dos pais de Juan Jardel, em São Luís. Da esquerda para a direita: Miqueias Ferreira, Wallisson Dourado, Juan Jardel, James Lima e Maykon Deykon. Foto por Aurélio Travassos.
+**Ano:** 2020
+**Data:** 02/02/2020
+**Integrantes na foto:** Miqueias Ferreira, Wallisson Dourado, Juan Jardel, James Lima, Maykon Deykon
+**Fotógrafo:** Aurélio Travassos
+**Arquivo:** images/recriacao-foto-oficial-02-02-2020.jpg
+
+**Link:**
+https://raw.githubusercontent.com/the-midnight-rider/midnight-rider-assets/main/images/recriacao-foto-oficial-02-02-2020.jpg
+
+---
+
 ### Foto Fim do Show em 18/10/2023
 
 **Tipo:** Imagem
